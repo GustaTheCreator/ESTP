@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { apiFetch } from '../api';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 
 const LoanRequestsManager = () => {
     const [loanRequests, setLoanRequests] = useState([]);

@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
 import './App.css';
 import Admin from './Pages/Admin';
 import Home from './Pages/Home';
@@ -26,7 +26,7 @@ function RequireUser({ staff = false, children }) {
 function App() {
   return (
     <UserProvider>
-      <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+      <BrowserRouter>
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />

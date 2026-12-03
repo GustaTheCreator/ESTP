@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router';
 import { apiFetch } from '../api';
 import { UserContext } from '../context/UserContext';
 import './Style/Navbar.css';

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { apiFetch } from '../api';
-import { useParams } from 'react-router-dom';
+import { useParams } from 'react-router';
 import './Style/LoanStatus.css'; // Reaproveitando o arquivo de estilos do LoanStatus
 
 const LoanDetails = () => {
